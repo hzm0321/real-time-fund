@@ -330,7 +330,7 @@ docker compose up -d
 
 欢迎基金实时开发者加入微信群聊讨论开发与协作：
 
-<img src="./doc/weChatGroupDevelop.jpg" width="300">
+<img src="https://mouvsqlmgymsaxikvqsh.supabase.co/storage/v1/object/public/public-assets/wechat/develop.jpg" width="300">
 
 ## 📝 免责声明
 
