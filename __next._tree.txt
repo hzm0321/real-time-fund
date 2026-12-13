@@ -1,0 +1,3 @@
+:HL["/real-time-fund/_next/static/chunks/1wxmx76melgb3.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"lV7RW6NxkxtyYucCIqgpw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
